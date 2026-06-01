@@ -94,10 +94,10 @@ function buscarObjeto(zona) {
 
     if (esLaky) {
       textoDialogo.innerText =
-        "¡SÍ! Resguardado bajo las raíces del árbol, encuentras el diario de Alba, con el dibujo que le hizo a Laky cuando tenía 12 años. ¡Lo guardamos en el inventario!";
+        "¡SÍ! Resguardado bajo las raíces del árbol, encuentras el diario de Alba, con el dibujo que le hizo a Laky cuando tenía 12 años. ¡Lo guardamos en el inventario! ¡vuelve atrás para que Laky alce el vuelo y disfrutéis de un precioso atardecer!";
     } else {
       textoDialogo.innerText =
-        "¡SÍ! Al apartar unas piedras en el suelo, encuentras el juguete favorito de Chispi. ¡Lo guardamos en el inventario!";
+        "¡SÍ! Al apartar unas piedras en el suelo, encuentras el juguete favorito de Chispi. ¡Lo guardamos en el inventario! ¡vuelve atrás para bajar los escalones y disfrutar de un precioso atardecer!";
     }
 
     if (itemInventario) {
